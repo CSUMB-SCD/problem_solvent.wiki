@@ -6,12 +6,12 @@ Problem Solvent is a web application that allows people to post a problem they a
 mgorbea@csumb.edu<br>
 Github: github.com/meyag9<br>
 Slack: @mgorbea<br>
-<br>
+
 * Manuel Gonzalez<br>
 mangonzalez@csumb.edu<br>
 Github: github.com/manny42g<br>
 Slack @manny42g<br>
-<br>
+
 * Nigel Hardy<br>
 nhardy@csumb.edu<br>
 Github: github.com/nigelhardy<br>
