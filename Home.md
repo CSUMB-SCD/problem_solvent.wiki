@@ -16,3 +16,7 @@ Manuel Gonzalez<br>
 mangonzalez@csumb.edu<br>
 Github: github.com/manny42g<br>
 Slack @manny42g<br>
+
+## Deliverables
+We aim to deliver a web application that allows users to post problems and provide solutions to those problems. There will be a leaderboard based on the users ability to solve the community issues. The app will allow users to login using their existing google accounts.
+
