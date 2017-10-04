@@ -26,11 +26,11 @@ We want to create a bridge between those fortunate enough to have the knowledge 
 * Python / EC2 Server
   * Application logic will be implemented in Python and will run within Heroku. 
 * Database/Search
-* * SQLAlchemy database 
-* * Search
-* * DynamoDB queries, if just simple search by ingredient or by tags, otherwise Amazon
+  * SQLAlchemy database 
+  * Search
+  * DynamoDB queries, if just simple search by ingredient or by tags, otherwise Amazon
 * Web client:
-* * Bootstrap/jQuery/Javascript/CSS will be used for the frontend
+  * Bootstrap/jQuery/Javascript/CSS will be used for the frontend
 * User Login
-* * Google Login will be used for user login
+  * Google Login will be used for user login
 
