@@ -20,3 +20,7 @@ Slack @manny42g<br>
 ## Deliverables
 We aim to deliver a web application that allows users to post problems and provide solutions to those problems. There will be a leaderboard based on the users ability to solve the community issues. The app will allow users to login using their existing google accounts.
 
+## Motivation
+We want to create a bridge between those fortunate enough to have the knowledge to solve community problems, and those experiencing them in their lives. It will also give students an opportunity to use their education in a real-world situation.
+
+
