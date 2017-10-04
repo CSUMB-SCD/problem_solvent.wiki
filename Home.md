@@ -24,6 +24,7 @@ We aim to deliver a web application that allows users to post problems and provi
 ## Motivation
 We want to create a bridge between those fortunate enough to have the knowledge to solve community problems, and those experiencing them in their lives. It will also give students an opportunity to use their education in a real-world situation.
 
+## Approach and Technologies
 * Python / EC2 Server
   * Application logic will be implemented in Python and will run within Heroku. 
 * Database/Search
