@@ -1,17 +1,17 @@
 #Problem Solvent
 
 ## Team members
-Meya Gorbea
-mgorbea@csumb.edu
-Github: github.com/meyag9
-Slack: @mgorbea
-
-Nigel Hardy
-nhardy@csumb.edu
-Github: github.com/nigelhardy
-Slack @nigelhardy
-
-Manuel Gonzalez
-mangonzalez@csumb.edu
-Github: github.com/manny42g
-Slack @manny42g
+Meya Gorbea<br>
+mgorbea@csumb.edu<br>
+Github: github.com/meyag9<br>
+Slack: @mgorbea<br>
+<br>
+Nigel Hardy<br>
+nhardy@csumb.edu<br>
+Github: github.com/nigelhardy<br>
+Slack @nigelhardy<br>
+<br>
+Manuel Gonzalez<br>
+mangonzalez@csumb.edu<br>
+Github: github.com/manny42g<br>
+Slack @manny42g<br>
