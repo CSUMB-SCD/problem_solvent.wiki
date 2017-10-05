@@ -3,16 +3,19 @@ Problem Solvent is a web application that allows people to post a problem they a
 
 ## Team members
 * Meya Gorbea<br>
+System Architect<br>
 mgorbea@csumb.edu<br>
 Github: github.com/meyag9<br>
 Slack: @mgorbea<br>
 
 * Manuel Gonzalez<br>
+Product Manager<br>
 mangonzalez@csumb.edu<br>
 Github: github.com/manny42g<br>
 Slack @manny42g<br>
 
 * Nigel Hardy<br>
+QA Manager<br>
 nhardy@csumb.edu<br>
 Github: github.com/nigelhardy<br>
 Slack @nigelhardy<br>
