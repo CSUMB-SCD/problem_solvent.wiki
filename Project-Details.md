@@ -27,4 +27,4 @@ Building on the above, we’d like to create a user friendly experience by addin
 ### Milestone 3
 We plan to spend the last few weeks creating a ranking sytem for the user experience. This will allow the user that posted a problem to select their favorite answer and create a ranking system. We will also polish the styling and add simple finishing touches. 
 ## System Diagram
-![System Overview Diagram](https://image.ibb.co/jYnAWG/problem_solvent_diagram.jpg)
+![System Overview Diagram](https://image.ibb.co/dfz7BG/problem_solvent_diagram.jpg)
