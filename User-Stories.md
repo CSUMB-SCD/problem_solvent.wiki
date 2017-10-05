@@ -46,7 +46,7 @@
 
 ### User Story #9) As a user, I can create a team of other users to post solutions to problems.
 * Teams can submit solutions together.
-* Teams can recieve points together if their solution is chosen
+* Teams can receive points together if their solution is chosen
 * Can add and remove users to the team
 * Members can request become part of a team 
 
