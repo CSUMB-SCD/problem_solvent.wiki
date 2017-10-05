@@ -2,7 +2,9 @@
 
 ### User Story #2)
 
-### User Story #3)
+### User Story #3)As a user, I should be able to post a problem.
+* The problem can be viewed by any user.
+* There can be text, images, or an embedded video to describe the problem.
 
 ### User Story #4)
 
