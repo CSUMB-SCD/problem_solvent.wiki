@@ -1,4 +1,3 @@
-# Mockups
 ## About Page
 ![About Page](https://image.prntscr.com/image/mNhoni5aRT284uPZy7_dEQ.png)
 ## Post a Problem Page
