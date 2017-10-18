@@ -12,4 +12,4 @@ Nigel Hardy
 ![Post a Problem](https://image.prntscr.com/image/NDCN2F-cRqGyIia9I8psLQ.png)
 ## Account Page
 Manuel Gonzalez
-![Account page](https://imgur.com/hs34ngx)
+![Account page](https://i.imgur.com/hs34ngx.png)
