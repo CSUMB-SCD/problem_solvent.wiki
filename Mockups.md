@@ -10,4 +10,6 @@ Nigel Hardy
 ## Post a Problem Page
 Nigel Hardy
 ![Post a Problem](https://image.prntscr.com/image/NDCN2F-cRqGyIia9I8psLQ.png)
-
+## Account Page
+Manuel Gonzalez
+![Account page](https://imgur.com/a/ELNxu)
