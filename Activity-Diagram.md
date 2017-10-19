@@ -1,1 +1,1 @@
-![Login Activity](https://i.imgur.com/Rz7CdNr.png)
+![Login Activity](https://i.imgur.com/IgbRDUI.png)
