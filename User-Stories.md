@@ -54,16 +54,16 @@
 * View users account creation date number of solutions posted (including not-accepted)
 * View user's contact information
 
-### User Story #9) As a user, I can create a organization of users to post solutions to problems.
-* Can add and remove users to the team
-* Members can request to become part of a team 
-* Organizations points are a sum of all members points
-* Organizations rankings are visible on the leader board
-* Each member of the team will show that they are a member on their own profile
+### User Story #9) As a user, I can change my account information.
+* Can change email address
+* Can upload a new profile photo
+* Can delete profile photo and use default
+* Change password (if account not created with google)
+* Change organization
 
 ### User Story #10) As a user, I can choose point value of problem solution (subject to admin approval)
 * When I post a problem there will be an option to enter difficulty points
 * Points will be awarded to the individual or team that solves the problem
 * Points must match the difficulty of the problem posted
 * User can add a comment defining why they believe the point value is accurate
-* User can see if point value is accepted or declined
+* Site admin can alter point value if deemed incorrect
