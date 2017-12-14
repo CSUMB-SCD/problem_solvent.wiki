@@ -1,1 +1,1 @@
-![Site Map](https://image.prntscr.com/image/gMd0WHHZS9iw9xQ7Lpuhhg.png)
+![Site Map](https://user-images.githubusercontent.com/9092087/34019892-e1b05ff4-e0e5-11e7-958e-73c1aa3abd2e.png)
