@@ -7,3 +7,6 @@ Testing and viewing the coverage was a very useful tool during our development p
 
 ### Collaboration
 Throughout the development process finding time to regularly meet was a challenge. We overcame this by meeting once a week, communicating via Slack, and always updating our Github project board. 
+
+### Django and ORM
+Using an Object-Relational Mapping database was really interesting and helpful, but added some difficulty when changing our models. We are using an SQL database underneath, but did not have to write any SQL statements ourselves. It fit really well with our project, but was somewhat hard to understand in the beginning.
