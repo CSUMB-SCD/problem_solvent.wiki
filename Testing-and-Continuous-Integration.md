@@ -8,5 +8,3 @@ Coverage: 63%
 We are hosting the coverage analysis, which would not be in a real production website. However, we found the tool useful and wanted to show it off.
 
 [Unittest Coverage Analysis](https://problem-solvent.herokuapp.com/coverage/index.html)
-# Lessons Learned
-We found instances of dead code that had been left behind, and other bugs that were not obvious. 
