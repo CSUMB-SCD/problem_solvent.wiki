@@ -1,7 +1,9 @@
-
-
 ### Third party login
 I ran into some issues while trying to implement a Google sign in option into our code. While the Google documentation, I was having trouble incorporating Flow, Credentials, and Storage objects into our code. I overcame this problem by finding a Django component (Social-Django) that takes care of that process for me and I was able to easily implement the third party sign in. 
 
 ### Unit Testing
 Testing and viewing the coverage was a very useful tool during out development process. It would show us parts of our code that were no longer used, and help us redesign how we write the code. Sometimes it was difficult and forgetting to set environment variables in all of our environments caused heartache. Django-nose shows coverage and provides a lot of features that were extremely helpful, but created a learning curve. Research had to be done to figure out what was available to us. Overall we learned that new tools can be helpful, but we need to account for the learning curve and not just the benefits.
+
+
+### Collaboration
+Throughout the development process finding time to regularly meet was a challenge. We overcame this by meeting once a week, communicating via Slack, and always updating our Github project board. 
