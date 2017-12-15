@@ -4,7 +4,7 @@
 # CircleCI Setup
 We are using CircleCI and the Django testing suite called Django-nose. It allows us to test Django specific functions and features. Each part of our project is separated into folders that Django calls 'applications.' That allows us to run tests on each application independently. Each app is divided into models, which holds the data, and views, which displays the pages. The templates are not included and it outputs html that allows us to view which lines are covered and which are not. 
 ## Coverage
-Coverage: 63%
+Coverage: 71%
 We are hosting the coverage analysis, which would not be in a real production website. However, we found the tool useful and wanted to show it off.
 
 [Unittest Coverage Analysis](https://problem-solvent.herokuapp.com/coverage/index.html)
