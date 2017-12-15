@@ -1,5 +1,6 @@
 Use case diagram for user and problem poster.
-![Use Case Diagram #1](https://user-images.githubusercontent.com/11435794/31644083-00add21c-b2a9-11e7-83d6-a33cb6c4600a.png)
+![problemsolvent_usecase](https://user-images.githubusercontent.com/11435794/34020551-c6105412-e0e9-11e7-9086-b0d061883ad2.png)
+
 
 ***
 
