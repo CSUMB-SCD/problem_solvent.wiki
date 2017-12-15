@@ -7,5 +7,5 @@ We are using CircleCI and the Django testing suite called Django-nose. It allows
 Coverage: 71%
 We are hosting the coverage analysis, which would not be in a real production website. However, we found the tool useful and wanted to show it off.
 
-[Unittest Coverage Analysis](https://problem-solvent.herokuapp.com/coverage/index.html)
+[HTML Unittest Coverage Analysis](https://problem-solvent.herokuapp.com/coverage/index.html)
 ![coverage](https://user-images.githubusercontent.com/9092087/34022349-99541666-e0f3-11e7-8e40-6bc9e438fd11.png)
