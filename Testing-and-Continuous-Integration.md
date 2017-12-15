@@ -12,4 +12,4 @@ We are hosting the coverage analysis, which would not be in a real production we
 ![coverage](https://user-images.githubusercontent.com/9092087/34022349-99541666-e0f3-11e7-8e40-6bc9e438fd11.png)
 ## Other Testing 
 We used manual testing to check that everything displayed correctly and its variance from device to other device size.
-[Manual Testing](https://docs.google.com/spreadsheets/d/1vkbqXmra_dMZFW-6auNc2_7POnvYKwShZy2EzT8WF0U/edit#gid=0)
+[Manual Test Cases](https://docs.google.com/spreadsheets/d/1vkbqXmra_dMZFW-6auNc2_7POnvYKwShZy2EzT8WF0U/edit#gid=0)
