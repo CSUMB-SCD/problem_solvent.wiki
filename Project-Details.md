@@ -15,7 +15,7 @@ We want to create a bridge between those fortunate enough to have the knowledge 
 * User Login
   * Google Login will be used for user login
 ### UPDATE:
-We ended up using Django as the python framework and PostgreSQL as database. We had issues using web-sockets with Django for the chat app, and that forced us to change the database back-end.
+We ended up using Django as the python framework and PostgreSQL as the database. We had issues using web-sockets with Django for the chat app, and that forced us to change the database back-end. All is well that ends well.
 ## Dependencies and Risks
 We plan to create a small scale web application which may cause problems if too many users sign up as our app will not be scalable. The technology we are using is new to us, so we will allow ourselves time to do research and get familiar with SQLAlchemy and Flask. 
 
