@@ -14,7 +14,7 @@ We want to create a bridge between those fortunate enough to have the knowledge 
   * Bootstrap/jQuery/Javascript/CSS will be used for the frontend
 * User Login
   * Google Login will be used for user login
-### NOTE:
+### UPDATE:
 We ended up using Django as the python framework and PostgreSQL as database. We had issues using web-sockets with Django for the chat app, and that forced us to change the database back-end.
 ## Dependencies and Risks
 We plan to create a small scale web application which may cause problems if too many users sign up as our app will not be scalable. The technology we are using is new to us, so we will allow ourselves time to do research and get familiar with SQLAlchemy and Flask. 
