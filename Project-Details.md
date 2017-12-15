@@ -8,7 +8,7 @@ We want to create a bridge between those fortunate enough to have the knowledge 
 * Python / EC2 Server
   * Application logic will be implemented in Python and will run within Heroku
 * Database/Search
-  * SQLAlchemy database 
+  * PostgreSQL database 
   * Search
 * Web client:
   * Bootstrap/jQuery/Javascript/CSS will be used for the frontend
